@@ -1,0 +1,33 @@
+﻿[LOCATIONS]
+College Main Building
+Central Library
+Tech Hostel
+Student Canteen
+Main Gate
+City Hospital
+Central Market
+Railway Station
+Bus Terminal
+Sports Complex
+Innovation Hub
+Auditorium
+
+[ROADS]
+College Main Building|Central Library|2.50
+College Main Building|Tech Hostel|3.00
+College Main Building|Main Gate|1.20
+College Main Building|Auditorium|0.80
+Central Library|Student Canteen|1.50
+Central Library|Innovation Hub|1.80
+Tech Hostel|Student Canteen|2.00
+Tech Hostel|Sports Complex|2.20
+Student Canteen|Auditorium|1.10
+Main Gate|Central Market|2.40
+Main Gate|Bus Terminal|3.50
+City Hospital|Central Market|1.70
+City Hospital|Railway Station|2.80
+City Hospital|Bus Terminal|1.90
+Central Market|Railway Station|3.20
+Bus Terminal|Railway Station|2.10
+Sports Complex|Innovation Hub|2.60
+Innovation Hub|Auditorium|1.40

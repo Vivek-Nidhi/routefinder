@@ -1,0 +1,24 @@
+﻿# Build and binary files
+bin/
+build/
+*.exe
+*.o
+*.obj
+*.out
+*.app
+
+# IDE and editor files
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+.idea/
+*.swp
+*.swo
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
